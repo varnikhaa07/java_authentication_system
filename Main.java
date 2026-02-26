@@ -7,7 +7,7 @@ public class Main {
 
     static String url = "jdbc:mysql://localhost:3306/fitness_app?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
     static String user = "root";
-    static String dbPassword = "Vaarthi_19";   // <-- change this
+    static String dbPassword = "YOUR_PASSWORD";   
 
     public static void main(String[] args) {
 
@@ -39,7 +39,6 @@ public class Main {
         }
     }
 
-    // ================= REGISTER =================
     public static void register(Scanner sc) {
 
         try (Connection con = DriverManager.getConnection(url, user, dbPassword)) {
@@ -92,7 +91,6 @@ public class Main {
         }
     }
 
-    // ================= LOGIN =================
     public static void login(Scanner sc) {
 
         try (Connection con = DriverManager.getConnection(url, user, dbPassword)) {
@@ -132,7 +130,6 @@ public class Main {
         }
     }
 
-    // ================= HASH FUNCTION =================
     public static String hashPassword(String password) {
 
         try {
